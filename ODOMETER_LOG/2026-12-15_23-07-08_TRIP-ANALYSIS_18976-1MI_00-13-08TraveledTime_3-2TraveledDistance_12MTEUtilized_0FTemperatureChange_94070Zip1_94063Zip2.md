@@ -45,4 +45,4 @@
 * + Red Light Whipple and Veterans Blvd. (Off the 101) - 33 MTE (18,975.2 miles)
 * 04:26:29 - Brewster - 31 MTE
 * 04:27:11 - Jefferson - 31 MTE
-* 04:28:14 - Walnut and Veterans Blvd - (18,976.1 miles) - 30 MTE
+* 04:28:14 - Walnut and Veterans Blvd - (18,976.0 miles) - 30 MTE
