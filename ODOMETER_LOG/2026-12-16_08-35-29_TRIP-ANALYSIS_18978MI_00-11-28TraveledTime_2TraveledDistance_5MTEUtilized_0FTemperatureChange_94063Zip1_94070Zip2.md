@@ -34,10 +34,10 @@
 
 ## Notes
 
-Main and Veterans Blvd. - 20 MTE
-04:32:00 - Red Light Brewster - 19 MTE (18.976.3 miles)
-04:33.22 - Red Light - Whipple and Veterans Blvd. (18,976.7 miles) - 19 MTE
-Industrial Way - (18,976.8 miles) - 18 MTE
-Industrial Way and Howard - 17 MTE
-El Camino Real and Brittan - 17 MTE
-El Camino Real and Arroyo Ave. - 16 MTE
+* Main and Veterans Blvd. - 20 MTE
+* 04:32:00 - Red Light Brewster - 19 MTE (18.976.3 miles)
+* 04:33.22 - Red Light - Whipple and Veterans Blvd. (18,976.7 miles) - 19 MTE
+* Industrial Way - (18,976.8 miles) - 18 MTE
+* Industrial Way and Howard - 17 MTE
+* El Camino Real and Brittan - 17 MTE
+* El Camino Real and Arroyo Ave. - 16 MTE
