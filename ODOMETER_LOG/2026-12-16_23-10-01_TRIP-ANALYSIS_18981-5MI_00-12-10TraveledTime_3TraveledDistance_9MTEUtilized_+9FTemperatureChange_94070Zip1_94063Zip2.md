@@ -34,12 +34,12 @@
 
 ## Notes
 
-23:02:40 - Brittan ramp to 101 was closed
-04:51:03 - Industrial Way and Whipple - 22 MTE
-04:54:06 - Veterans Blvd. and Whipple - 21 MTE
-23:05:50 - Orange cones and sign "Closed Ramp" on the South-West, east-bound right-most lane of the street over Whipple (by gas station)
-04:55:30 - Main St. - 19 MTE
-04:56:42 - Walnut St. - 19 MTE (98.4 miles)
+* 23:02:40 - Brittan ramp to 101 was closed
+* 04:51:03 - Industrial Way and Whipple - 22 MTE
+* 04:54:06 - Veterans Blvd. and Whipple - 21 MTE
+* 23:05:50 - Orange cones and sign "Closed Ramp" on the South-West, east-bound right-most lane of the street over Whipple (by gas station)
+* 04:55:30 - Main St. - 19 MTE
+* 04:56:42 - Walnut St. - 19 MTE (98.4 miles)
 
 **HIGHLIGHTS:** 
 I was taken aback by the increase of 9 F degrees from San Carlos to Redwood City. I think it unlikely, and right now, doing some research, I find that across the bay area, around 23 hours on 2026-12-16, or 0700 UTC (https://www.wpc.ncep.noaa.gov/sfc/sfcobs/sfcgifhi07Z_large.gif), temperatures along the bay area were between mid and high 40s. 
