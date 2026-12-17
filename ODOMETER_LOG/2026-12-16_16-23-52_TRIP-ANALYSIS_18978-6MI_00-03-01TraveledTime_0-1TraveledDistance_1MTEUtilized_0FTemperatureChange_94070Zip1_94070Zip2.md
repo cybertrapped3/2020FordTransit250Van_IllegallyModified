@@ -14,7 +14,7 @@
 
 ## Referenced TRIP-END
 
-- Entry ID: 20261216162351_94071
+- Entry ID: 20261216162351_94070
 - Date: 2026-12-16
 - Time: 16:23:51
 - Odometer: 18978.6 miles
@@ -30,7 +30,7 @@
 - MTE Utilized: 1 miles
 - Temperature Change: 0 °F
 - Starting ZIP: 94070
-- Ending ZIP: 94071
+- Ending ZIP: 94070
 
 ## Notes
 
