@@ -1,7 +1,5 @@
 # TRIP-ANALYSIS
 
-- Analysis Entry ID: INCOMPLETE
-
 ## Referenced TRIP-START
 
 - Entry ID: 20261216225750_94070
